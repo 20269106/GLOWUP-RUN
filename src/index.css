@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Noto+Sans+KR:wght@400;700;900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Noto Sans KR", ui-sans-serif, system-ui, sans-serif;
+  --font-pixel: "Press Start 2P", monospace;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  image-rendering: pixelated;
+  cursor: none;
+}
+
+button, a {
+  cursor: none !important;
+}
+
